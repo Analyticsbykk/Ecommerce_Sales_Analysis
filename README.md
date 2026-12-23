@@ -33,5 +33,9 @@ An E-commerce Sales Analysis project developed using Microsoft Excel to evaluate
 - Business report (PDF)
 - Sales dashboard
 
+## Dashboard Preview
+
+![E-commerce Sales Dashboard](Ecommerce_Sales_Analysis_Dashboard.png)
+
 ## Conclusion
 This project demonstrates practical Excel data analysis skills, including data summarization, KPI calculations, business reporting, and deriving actionable insights from sales data.
